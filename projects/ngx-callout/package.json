@@ -1,6 +1,6 @@
 {
   "name": "ngx-callout",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Angular callout component for info, warning, error, success, tip and important messages: accessible, responsive inline alerts and notice boxes with zero dependencies.",
   "keywords": [
     "angular",
@@ -45,8 +45,8 @@
     "url": "https://github.com/vishaalsharmaa/ngx-callout/issues"
   },
   "peerDependencies": {
-    "@angular/common": "^21.0.0",
-    "@angular/core": "^21.0.0"
+    "@angular/common": "^21.0.0 || ^22.0.0",
+    "@angular/core": "^21.0.0 || ^22.0.0"
   },
   "dependencies": {
     "tslib": "^2.3.0"

@@ -72,7 +72,7 @@ Change any input in a form and see the callout and its template code update as y
 npm install ngx-callout
 ```
 
-Requires Angular 21 or newer.
+Works with Angular 21 and 22.
 
 ## Usage
 
